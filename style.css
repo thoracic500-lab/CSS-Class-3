@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ul, ol {
+    list-style: none;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    max-width: 1140px;
+    margin: auto;
+   
+}
+nav{
+    background-color: rgb(246, 229, 229);
+
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #aaa;
+}
+nav ul li{
+    display: inline-block;
+    padding: 0 5px;
+}
+nav ul li a{
+    color: rgb(20, 20, 20);
+    font-weight: 600;
+    transition: 300ms;
+}
+nav ul li:hover > a{
+    color: orangered;
+}
+nav ul li .submenu{
+    position: absolute;
+    border: 1px solid #aaa;
+    margin-top: 80px;
+    visibility: hidden;
+    opacity: 0;
+    border-top: 4px solid orangered;
+    transition: 0.4s;
+}
+nav ul li .submenu li{
+    display: block;
+    width: 200px;
+    text-align: left;
+    background-color: white;
+    border-bottom: 1px solid #aaa;
+}
+nav ul li .submenu li a{
+    display: block;
+padding: 10px 0;
+}
+nav ul li .submenu li:hover
+{
+    padding-left: 20px;
+    transition: 300ms;
+}
+nav ul li:hover > .submenu {
+    opacity: 1;
+    visibility: visible;
+    margin-top: 20px;
+}
+nav ul li .submenu li .submenu{
+    top: 0;
+    left: 100px;
+}
